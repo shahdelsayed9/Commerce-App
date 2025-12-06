@@ -1,0 +1,152 @@
+body {
+    background-color: rgb(204, 204, 204);
+}
+
+h2{
+    font-size: 100px;
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    padding: 25px 0;
+    background-color: #0062d3;
+}
+
+h1 {
+    color: inherit;
+}
+
+#blog {
+    position: relative;
+}
+
+#blog .card-body span {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%);
+
+
+}
+
+#services {
+    position: relative;
+}
+
+#services .card {
+    height: 300px;
+}
+
+#services .card-body {
+    padding-top: 150px;
+}
+
+#services .card i {
+    color: black;
+    font-size: 50px;
+    background-color: #fff;
+    border: 7px solid #0078ff;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%);
+    top: 30px;
+    bottom: 50%;
+}
+
+.card:hover .card i {
+    background-color: #0078ff;
+    border: 7px solid #c8dcf1;
+}
+
+#blog .card-footer svg {
+    font-size: 30%;
+}
+
+#contact {
+    background-image: url(../images/overlay-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#contact ul i {
+    text-align: center;
+    padding-top: 5px;
+    color: black;
+    font-size: x-large;
+    background-color: #fff;
+    border: 5px solid rgb(96, 96, 255);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%
+}
+
+#contact ul i:hover {
+    color: #fff;
+    font-size: x-large;
+    background-color: rgb(96, 96, 255);
+    border: 5px solid rgb(183, 183, 245);
+
+}
+
+.hero-img {
+    position: relative;
+}
+
+h1 {
+    color: #fff;
+    font-size: 500px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -100%);
+}
+
+#award {
+    background-image: url(../images/counters-bg.jpg);
+    height: 350px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    position: relative;
+}
+
+#award .award-layer {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    background-color: rgba(0, 0, 255, 0, 4);
+}
+
+#award .inner i {
+    color: #fff;
+    font-size: 60px;
+    background-color: transparent;
+    border: 7px solid #a4bedb;
+    padding: 10px 10px;
+    margin-bottom: 20px;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+#award .inner .award-info{
+    padding-top: 40px;
+}
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+input {
+    width: 500px;
+    height: 40px;
+}
